@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* React Flow custom styles */
+.react-flow__node-mindmap {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
